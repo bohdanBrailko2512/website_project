@@ -1,0 +1,58 @@
+/* Базові стилі для денної теми */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #ffffff; /* Світлий фон */
+    color: #333333; /* Темний текст */
+    transition: background-color 0.3s, color 0.3s; /* Плавний перехід між темами */
+}
+
+/* Стилі для нічної теми (активуються класом .dark-theme) */
+body.dark-theme {
+    background-color: #1a1a1a; /* Темний фон */
+    color: #f4f4f4; /* Світлий текст */
+}
+
+/* Стилізація коментарів */
+#comments-container {
+    margin-top: 20px;
+    max-height: 400px;
+    overflow-y: auto; /* Додаємо прокрутку, якщо коментарів багато */
+}
+
+.comment-item {
+    border-bottom: 1px solid #ccc;
+    padding: 15px 0;
+}
+
+body.dark-theme .comment-item {
+    border-bottom-color: #444; /* Темніша лінія в нічному режимі */
+}
+
+/* Кнопка перемикання теми */
+#theme-toggle {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#theme-toggle:hover {
+    background-color: #0056b3;
+}
+
+/* Футер */
+footer {
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+    font-style: italic;
+}
+
+body.dark-theme footer {
+    border-top-color: #333;
+}
