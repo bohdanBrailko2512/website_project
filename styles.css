@@ -9,6 +9,14 @@ body {
     transition: background-color 0.3s, color 0.3s; /* Плавний перехід між темами */
 }
 
+h1 {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    border-bottom: 2px solid #003580; /*синій колір */
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
 /* Стилі для нічної теми (активуються класом .dark-theme) */
 body.dark-theme {
     background-color: #1a1a1a; /* Темний фон */
